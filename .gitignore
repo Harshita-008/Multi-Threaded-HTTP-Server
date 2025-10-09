@@ -1,0 +1,23 @@
+# Java compiled classes
+/bin/
+/out/
+/*.class
+
+# IntelliJ IDEA / Eclipse / VS Code project files
+/.idea/
+/*.iml
+/.vscode/
+
+# Log files
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets (if you add any in future)
+/.env
+
+# Uploads folder is tracked only via .gitkeep, ignore everything else
+resources/uploads/*
+!resources/uploads/.gitkeep
